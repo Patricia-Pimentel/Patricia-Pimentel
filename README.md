@@ -5,4 +5,4 @@ Sou formada em em Ciencias Contabeis pela UnB Universidade de Brasilia e estou c
 
 - 🔭 Atualmente estou trabalhando como contadora no escritorio Wise Contabilidade e Auditoria.
 - 🌱 Estou aprendendo sobre tecnologia em varias fontes, na faculdade e por cusros online.
-- 😄 No momento sei um pouco sobre HTML, CSS e JavaSpript, fiz um curso sobre Dart e sei um pouco sobre SQL e C.
+- 😄 No momento sei um pouco sobre HTML, CSS, JavaSpript,Python, Java,SQL, C, Dart, mobile e backend.
